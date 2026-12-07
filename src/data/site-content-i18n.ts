@@ -127,11 +127,11 @@ const entries: [string, string, string][] = [
   // Pages: acknowledgement
   ["Acknowledgement", "आभार", "కృతజ్ఞతలు"],
   ["Recognition of the people and organisations contributing to the laboratory and this website.", "प्रयोगशाला और इस वेबसाइट में योगदान देने वाले लोगों और संगठनों की सराहना।", "ప్రయోగశాల మరియు ఈ వెబ్‌సైట్‌కు తోడ్పడుతున్న వ్యక్తులు మరియు సంస్థలకు గుర్తింపు."],
-  ["The Central Forensic Science Laboratory, Hyderabad acknowledges the professional contribution of its scientific, technical, administrative and support personnel in carrying out the laboratory’s responsibilities.", "केंद्रीय न्यायालयिक विज्ञान प्रयोगशाला, हैदराबाद प्रयोगशाला के दायित्वों के निर्वहन में अपने वैज्ञानिक, तकनीकी, प्रशासनिक और सहायक कर्मियों के पेशेवर योगदान का आभार व्यक्त करती है।", "కేంద్ర ఫోరెన్సిక్ సైన్స్ ప్రయోగశాల, హైదరాబాద్ ప్రయోగశాల బాధ్యతల నిర్వహణలో తన శాస్త్రీయ, సాంకేతిక, పరిపాలనా మరియు సహాయక సిబ్బంది వృత్తిపరమైన తోడ్పాటును గుర్తిస్తోంది."],
-  ["This website is intended to make institutional information more accessible to the public. The final list of contributors and formal acknowledgements will be added after confirmation by the laboratory.", "इस वेबसाइट का उद्देश्य संस्थागत जानकारी को जनता के लिए अधिक सुलभ बनाना है। योगदानकर्ताओं की अंतिम सूची और औपचारिक आभार प्रयोगशाला की पुष्टि के बाद जोड़े जाएँगे।", "ఈ వెబ్‌సైట్ సంస్థాగత సమాచారాన్ని ప్రజలకు మరింత అందుబాటులోకి తీసుకురావడానికి ఉద్దేశించబడింది. తోడ్పడినవారి తుది జాబితా మరియు అధికారిక కృతజ్ఞతలు ప్రయోగశాల నిర్ధారణ తర్వాత జోడించబడతాయి."],
-  ["Scientific and technical personnel", "वैज्ञानिक और तकनीकी कर्मी", "శాస్త్రీయ మరియు సాంకేతిక సిబ్బంది"],
-  ["Administrative and support teams", "प्रशासनिक और सहायक दल", "పరిపాలనా మరియు సహాయక బృందాలు"],
-  ["Website contributors — details to be confirmed", "वेबसाइट योगदानकर्ता — विवरण की पुष्टि की जानी है", "వెబ్‌సైట్ తోడ్పడినవారు — వివరాలు నిర్ధారించాలి"],
+  ["The Central Forensic Science Laboratory, Hyderabad acknowledges the contributions of the people who built this website.", "केंद्रीय न्यायालयिक विज्ञान प्रयोगशाला, हैदराबाद इस वेबसाइट के निर्माण में योगदान देने वाले व्यक्तियों के प्रति आभार व्यक्त करती है।", "ఈ వెబ్‌సైట్ రూపకల్పనలో తోడ్పడిన వారికి కేంద్ర ఫోరెన్సిక్ సైన్స్ ప్రయోగశాల, హైదరాబాద్ కృతజ్ఞతలు తెలియజేస్తోంది."],
+  ["The website was created by a two-member team. Administrative responsibility rests with the Director.", "यह वेबसाइट दो सदस्यीय टीम द्वारा बनाई गई है। प्रशासनिक दायित्व निदेशक के पास है।", "ఈ వెబ్‌సైట్‌ను ఇద్దరు సభ్యుల బృందం రూపొందించింది. పరిపాలనా బాధ్యత డైరెక్టర్‌ది."],
+  ["Website Creation & Design — S Kumaran, CFSL Intern (JNTUH)", "वेबसाइट निर्माण एवं डिज़ाइन — S Kumaran, सीएफएसएल इंटर्न (जेएनटीयूएच)", "వెబ్‌సైట్ రూపకల్పన & డిజైన్ — S Kumaran, సీఎఫ్‌ఎస్‌ఎల్ ఇంటర్న్ (జేఎన్‌టీయూహెచ్)"],
+  ["Website Content — Sai Teja, Forensic Professional (CFSL)", "वेबसाइट सामग्री — Sai Teja, फोरेंसिक पेशेवर (सीएफएसएल)", "వెబ్‌సైట్ కంటెంట్ — Sai Teja, ఫోరెన్సిక్ ప్రొఫెషనల్ (సీఎఫ్‌ఎస్‌ఎల్)"],
+  ["Administrative — Dr. Deepak Midha, Director", "प्रशासन — डॉ. दीपक मिढ़ा, निदेशक", "పరిపాలన — డాక్టర్ దీపక్ మిధా, డైరెక్టర్"],
 
   // Pages: prominent cases
   ["Prominent Cases", "प्रमुख मामले", "ప్రముఖ కేసులు"],

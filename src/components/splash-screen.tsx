@@ -14,6 +14,17 @@ export function SplashScreen() {
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
+    let skip = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try {
+      if (sessionStorage.getItem("cfsl-splash-seen")) skip = true;
+      sessionStorage.setItem("cfsl-splash-seen", "1");
+    } catch {
+      /* storage unavailable: show the splash as usual */
+    }
+    if (skip) {
+      setVisible(false);
+      return;
+    }
     document.body.classList.add("cfsl-splash-active");
     const leaveTimer = window.setTimeout(() => setLeaving(true), DISPLAY_DURATION_MS);
     const removeTimer = window.setTimeout(() => {
@@ -33,23 +44,19 @@ export function SplashScreen() {
   return (
     <div
       className={`cfsl-splash${leaving ? " cfsl-splash--leaving" : ""}`}
-      role="status"
-      aria-label="CFSL, Hyderabad. Website loading."
-      aria-live="polite"
+      aria-hidden="true"
     >
       <div className="cfsl-splash__content">
         <Image
           className="cfsl-splash__logo"
           src="/Central-Forensic-Science-Laboratory-removebg-preview.png"
-          alt="Directorate of Forensic Science Services emblem"
+          alt=""
           width={200}
           height={260}
           priority
           unoptimized
         />
         <span className="cfsl-splash__rule" aria-hidden="true" />
-        aria-label={s.aria[lang]}
-        alt={s.logoAlt[lang]}
         <p className="cfsl-splash__title">{s.title[lang]}</p>
       </div>
     </div>

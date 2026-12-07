@@ -10,6 +10,7 @@ import {
   Info,
 } from "lucide-react";
 import { getLang } from "../../../lib/i18n-server";
+import { ExternalLink } from "../../../components/layout/external-link";
 import { navLabel } from "../../../data/ui-text";
 import { categoryText, linkText, localizeVacancy, nt } from "../../../data/notices-i18n";
 
@@ -250,15 +251,13 @@ export default async function NoticeCategoryPage({ params }: Props) {
 
                     <p>{item.description[lang]}</p>
 
-                    <a
+                    <ExternalLink
                       href={officialLinkHrefs[i]}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      lang={lang}
                       className="notice-resource-action"
                     >
                       {item.label[lang]}
-                      <ArrowUpRight size={17} />
-                    </a>
+                    </ExternalLink>
                   </div>
                 </article>
               ))}

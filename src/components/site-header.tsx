@@ -32,6 +32,15 @@ export function SiteHeader() {
     setOpenMenu(null);
   };
 
+  // Steps the root font size between 14px and 22px; 16px is the default.
+  const changeTextSize = (change: number | "reset") => {
+    const root = document.documentElement;
+    const current = parseFloat(getComputedStyle(root).fontSize) || 16;
+    const next = change === "reset" ? 16 : Math.min(22, Math.max(14, current + change));
+    root.style.fontSize = `${next}px`;
+    setOpenMenu(null);
+  };
+
   const toggleMenu = (name: string) =>
     setOpenMenu((current) => (current === name ? null : name));
 
@@ -86,11 +95,14 @@ export function SiteHeader() {
                   <ChevronDown className="small-chevron" size={13} aria-hidden="true" />
                 </button>
                 <div className="utility-menu">
-                  <button type="button" onClick={() => { document.documentElement.style.fontSize = "18px"; setOpenMenu(null); }}>
-                    {h.increaseText[lang]}
+                  <button type="button" onClick={() => changeTextSize(-2)}>
+                    {h.decreaseText[lang]}
                   </button>
-                  <button type="button" onClick={() => { document.documentElement.style.fontSize = "16px"; setOpenMenu(null); }}>
+                  <button type="button" onClick={() => changeTextSize("reset")}>
                     {h.resetText[lang]}
+                  </button>
+                  <button type="button" onClick={() => changeTextSize(2)}>
+                    {h.increaseText[lang]}
                   </button>
                   <button type="button" onClick={() => { document.body.classList.toggle("high-contrast"); setOpenMenu(null); }}>
                     {h.contrast[lang]}

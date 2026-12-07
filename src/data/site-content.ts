@@ -124,13 +124,13 @@ acknowledgement: {
   intro: "Recognition of the people and organisations contributing to the laboratory and this website.",
   heading: "Acknowledgement",
   paragraphs: [
-    "The Central Forensic Science Laboratory, Hyderabad acknowledges the professional contribution of its scientific, technical, administrative and support personnel in carrying out the laboratory’s responsibilities.",
-    "This website is intended to make institutional information more accessible to the public. The final list of contributors and formal acknowledgements will be added after confirmation by the laboratory.",
+    "The Central Forensic Science Laboratory, Hyderabad acknowledges the contributions of the people who built this website.",
+    "The website was created by a two-member team. Administrative responsibility rests with the Director.",
   ],
   bullets: [
-    "Scientific and technical personnel",
-    "Administrative and support teams",
-    "Website contributors — details to be confirmed",
+    "Website Creation & Design — S Kumaran, CFSL Intern (JNTUH)",
+    "Website Content — Sai Teja, Forensic Professional (CFSL)",
+    "Administrative — Dr. Deepak Midha, Director",
   ],
 },
 cases: {

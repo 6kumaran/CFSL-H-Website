@@ -176,7 +176,9 @@ export default async function ContentPage({ params }: Props) {
         <section className="section page-content">
           <div className="site-container page-content-single">
             <article className="page-article">
-              <span className="section-kicker">{common.draftKicker[lang]}</span>
+              {slug !== "acknowledgement" && (
+                <span className="section-kicker">{common.draftKicker[lang]}</span>
+              )}
 
               <h2>{page.heading}</h2>
 

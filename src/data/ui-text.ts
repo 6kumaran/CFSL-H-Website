@@ -7,6 +7,8 @@ export const headerText = {
     te: "భారత ప్రభుత్వం · హోం మంత్రిత్వ శాఖ · ఫోరెన్సిక్ సైన్స్ సర్వీసెస్ డైరెక్టరేట్",
   },
   accessibility: { en: "Accessibility", hi: "सुगम्यता", te: "యాక్సెసిబిలిటీ" },
+  skip: { en: "Skip to main content", hi: "मुख्य सामग्री पर जाएँ", te: "ప్రధాన కంటెంట్‌కు వెళ్లండి" },
+  decreaseText: { en: "Decrease text size", hi: "टेक्स्ट का आकार घटाएँ", te: "అక్షరాల పరిమాణం తగ్గించండి" },
   increaseText: { en: "Increase text size", hi: "टेक्स्ट का आकार बढ़ाएँ", te: "అక్షరాల పరిమాణం పెంచండి" },
   resetText: { en: "Reset text size", hi: "टेक्स्ट का आकार रीसेट करें", te: "అక్షరాల పరిమాణాన్ని రీసెట్ చేయండి" },
   contrast: { en: "Toggle high contrast", hi: "उच्च कंट्रास्ट चालू/बंद करें", te: "హై కాంట్రాస్ట్ ఆన్/ఆఫ్ చేయండి" },
@@ -58,9 +60,9 @@ export function navLabel(label: string, lang: Lang) {
 export const footerText = {
   aria: { en: "Site footer", hi: "साइट फ़ुटर", te: "సైట్ ఫుటర్" },
   brand: {
-    en: "Central Forensic Science Laboratories",
-    hi: "केंद्रीय न्यायालयिक विज्ञान प्रयोगशालाएँ",
-    te: "కేంద్ర ఫోరెన్సిక్ సైన్స్ ప్రయోగశాలలు",
+    en: "Central Forensic Science Laboratory, Hyderabad",
+    hi: "केंद्रीय न्यायालयिक विज्ञान प्रयोगशाला, हैदराबाद",
+    te: "కేంద్ర ఫోరెన్సిక్ సైన్స్ ప్రయోగశాల, హైదరాబాద్",
   },
   copy: {
     en: "Directorate of Forensic Science Services.",
@@ -81,7 +83,7 @@ export const footerText = {
     hi: "सीएफएसएल हैदराबाद, तेलंगाना, भारत",
     te: "సీఎఫ్‌ఎస్‌ఎల్ హైదరాబాద్, తెలంగాణ, భారతదేశం",
   },
-  emailPending: {
+  email: {
     en: "director.cfsl-hyd@gov.in",
     hi: "director.cfsl-hyd@gov.in",
     te: "director.cfsl-hyd@gov.in",
@@ -98,6 +100,27 @@ export const footerText = {
   backToTop: { en: "Back to top ↑", hi: "ऊपर जाएँ ↑", te: "పైకి వెళ్ళండి ↑" },
   backToTopAria: { en: "Back to top", hi: "ऊपर जाएँ", te: "పైకి వెళ్ళండి" },
 } satisfies Record<string, Localized>;
+
+// Footer policy links. Keys match the slugs in data/policies.ts (plus "feedback").
+export const policyLabels: Record<string, Localized> = {
+  "privacy-policy": { en: "Privacy Policy", hi: "गोपनीयता नीति", te: "గోప్యతా విధానం" },
+  "terms-and-conditions": { en: "Terms & Conditions", hi: "नियम और शर्तें", te: "నియమాలు మరియు షరతులు" },
+  "copyright-policy": { en: "Copyright Policy", hi: "कॉपीराइट नीति", te: "కాపీరైట్ విధానం" },
+  "hyperlinking-policy": { en: "Hyperlinking Policy", hi: "हाइपरलिंकिंग नीति", te: "హైపర్‌లింకింగ్ విధానం" },
+  "security-policy": { en: "Security Policy", hi: "सुरक्षा नीति", te: "భద్రతా విధానం" },
+  "accessibility-statement": { en: "Accessibility Statement", hi: "सुगम्यता कथन", te: "ప్రాప్యత ప్రకటన" },
+  "screen-reader-access": { en: "Screen Reader Access", hi: "स्क्रीन रीडर एक्सेस", te: "స్క్రీన్ రీడర్ యాక్సెస్" },
+  help: { en: "Help", hi: "सहायता", te: "సహాయం" },
+  feedback: { en: "Feedback", hi: "प्रतिक्रिया", te: "అభిప్రాయం" },
+};
+export const nationalPortalLabel: Localized = {
+  en: "National Portal of India",
+  hi: "भारत का राष्ट्रीय पोर्टल",
+  te: "భారత జాతీయ పోర్టల్",
+};
+export const policyNavAria: Localized = {
+  en: "Website policies", hi: "वेबसाइट नीतियाँ", te: "వెబ్‌సైట్ విధానాలు",
+};
 
 export const splashText = {
   aria: {
