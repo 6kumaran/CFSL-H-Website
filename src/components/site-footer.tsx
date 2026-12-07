@@ -74,7 +74,7 @@ export async function SiteFooter() {
       </nav>
 
       <div className="site-container footer-bottom">
-        <span>© {new Date().getFullYear()} {f.org[lang]}</span>
+        <span>© {new Date().getFullYear()} {f.org[lang]} | JNTUH</span>
         <span className="footer-bottom-note">{f.lastUpdated[lang]}{siteConfig.lastReviewed}</span>
         <a href="#top" aria-label={f.backToTopAria[lang]}>{f.backToTop[lang]}</a>
       </div>
